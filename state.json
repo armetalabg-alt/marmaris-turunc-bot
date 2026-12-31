@@ -67,5 +67,7 @@
     "db993711418ff7ab"
   ],
   "last_digest_date": "2026-12-31",
-  "sent_weather_alerts": []
+  "sent_weather_alerts": [
+    "rain:2027-01-02"
+  ]
 }
